@@ -1,0 +1,26 @@
+select {
+    padding: 8px;
+    margin: 10px;
+}
+
+li {
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    list-style: none;
+}
+
+.urgence-haute {
+    background: #ffdddd;
+    border-left: 5px solid red;
+}
+
+.urgence-moyenne {
+    background: #fff3cd;
+    border-left: 5px solid orange;
+}
+
+.urgence-faible {
+    background: #ddffdd;
+    border-left: 5px solid green;
+}
